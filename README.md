@@ -1,16 +1,21 @@
-## Hi there 👋
+# Yo, I'm Toronto755 🧠
 
-<!--
-**Toronto755/Toronto755** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Researcher · Studying algorithms
 
-Here are some ideas to get you started:
+### These days
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🧪 Exploring testing
+- 📚 Learning OCaml and Bash
+- 🔨 Building a home lab setup
+
+### Off-screen
+
+- Into rock climbing
+- A firm believer in good documentation
+
+### Quick intro
+
+- 🔭 Currently building my dotfiles
+- 🌱 Learning Spanish and Lithuanian
+
+_Thanks for reading — feel free to look around._
